@@ -1,6 +1,6 @@
 // Offline support. Pages and scripts load from the network first, so updates show up straight away,
 // and fall back to the saved copy when there is no signal.
-var CACHE = 'quickfire-v3';
+var CACHE = 'quickfire-v4';
 var FILES = ['./', 'index.html', 'questions.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); })); self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
